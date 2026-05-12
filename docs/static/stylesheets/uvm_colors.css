@@ -1,0 +1,38 @@
+/* Custom CSS that overrides the materiel theme */
+
+/* Set UVM Colors */
+[data-md-color-scheme="uvm"] {
+    /* Primary Colors */
+    --md-primary-fg-color: #154734;
+    --md-primary-fg-color--light: #1f684d;
+    --md-primary-fg-color--dark: #0c291e;
+
+    /* Anchors */
+    --md-typeset-a-color: #007851;
+    --md-accent-fg-color: #0c291e;
+}
+
+/* Darker color for headers */
+[data-md-color-scheme="uvm"] h1,
+[data-md-color-scheme="uvm"] h2,
+[data-md-color-scheme="uvm"] h3,
+[data-md-color-scheme="uvm"] h4,
+[data-md-color-scheme="uvm"] h5,
+[data-md-color-scheme="uvm"] h6 {
+    color: #0c291e;
+}
+
+/* Hide nav title */
+body > div.md-container > main > div > div.md-sidebar.md-sidebar--primary > div > div > nav > label {
+    display: none;
+}
+
+/* Using
+   .md-nav__item--section > .md-nav__link[for]
+   instead of what's here would change the color for only then first level of
+   nested links.
+*/
+/* Make headings for all sections UVM dark-green */
+.md-nav__item--nested > .md-nav__link[for] {
+  color: #154734;
+}

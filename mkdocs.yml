@@ -1,0 +1,63 @@
+site_name: "Introduction to MRI computing on the VACC"
+site_url: https://bfauber.w3.uvm.edu/workshop/site
+
+# Contents and Structure  ------------------------------------------------
+nav:
+
+  - Using the Bash shell:
+    - Basic commands interactively: bash-basics.md
+    - The Nano editor: nano.md
+    - Basic commands scripted: first_script.md
+  - About cluster computing:
+    - Structure of a cluster: structure.md
+    - What clusters are good for: purpose.md
+
+# Theme and Config ------------------------------------------------------
+theme:
+  name: material
+  palette:
+    scheme: uvm
+  favicon: static/favicon.svg
+  logo: static/logo.png
+  icon:
+    admonition:
+  features:
+    - content.code.copy # https://squidfunk.github.io/mkdocs-material/reference/code-blocks/
+    - search.suggest
+    - navigation.sections
+    - toc.integrate
+    - search.highlight
+    - navigation.instant # https://squidfunk.github.io/mkdocs-material/setup/setting-up-navigation
+    - navigation.instant.prefetch
+    - content.tooltips # https://squidfunk.github.io/mkdocs-material/reference/tooltipsc
+    - announce.dismiss # https://squidfunk.github.io/mkdocs-material/setup/setting-up-the-header/?h=ann#announcement-bar
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+plugins:
+  - search # https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search
+  - git-revision-date-localized:  # https://github.com/timvink/mkdocs-git-revision-date-localized-plugin
+      timezone: US/Eastern
+      type: custom
+      custom_format: "%b %d, %Y %H:%M %Z" # alternate %Y-%m-%d %H:%M %Z
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - abbr
+  - toc:
+      permalink: true # adds permalinks to headers
+  - pymdownx.details
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.blocks.caption
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+
+extra_css:
+  - static/stylesheets/uvm_colors.css
+  - static/stylesheets/tables.css
