@@ -11,6 +11,7 @@ you should edit `hello.sh` to have the following contents.
 
 ```
 #!/bin/bash
+
 #------------ Begin job specification
 
 #SBATCH --job-name="hello"
@@ -29,3 +30,23 @@ you should edit `hello.sh` to have the following contents.
 echo "Hello, world"
 
 ```
+
+Now that we have a Slurm job script, we submit it with the `sbatch` command.
+
+```
+[grundoon@vacc-login Projects]$ sbatch ~/hello.sh
+Submitted batch job 4367584
+```
+
+The output from `sbatch` is a **JobID**. Unless you say otherwise in the
+job script, the output file from the Slurm job will include the JobID and
+for the JobID above will be `slurm-4367584.out`.  We can see what is in
+the output file using the `cat` command.
+
+```
+[grundoon@vacc-login Projects]$ cat slurm-4367584.out 
+Hello, world
+```
+
+In the next section, we'll create the job script that does skull stripping.
+

@@ -5,12 +5,18 @@ site_url: https://bfauber.w3.uvm.edu/workshop/site
 nav:
 
   - Using the Bash shell:
-    - Basic commands interactively: bash-basics.md
+    - Basic shell commands interactively: bash-basics.md
     - The Nano editor: nano.md
-    - Basic commands scripted: first_script.md
+    - Scripting shell commands: first_script.md
+    - More scripting: more_shell.md
+    - Scripting a real task: skull-strip.md
   - About cluster computing:
     - Structure of a cluster: structure.md
     - What clusters are good for: purpose.md
+  - Running jobs:
+    - Defining a job: sbatch.md
+    - Creating a job script: job.md
+    - Skull strip job: sk_job.md
 
 # Theme and Config ------------------------------------------------------
 theme:
@@ -47,6 +53,7 @@ markdown_extensions:
   - attr_list
   - md_in_html
   - abbr
+  - def_list
   - toc:
       permalink: true # adds permalinks to headers
   - pymdownx.details
@@ -57,6 +64,7 @@ markdown_extensions:
       anchor_linenums: true
       line_spans: __span
       pygments_lang_class: true
+  - pymdownx.superfences
 
 extra_css:
   - static/stylesheets/uvm_colors.css
