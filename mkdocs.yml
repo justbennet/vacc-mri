@@ -4,6 +4,7 @@ site_url: https://bfauber.w3.uvm.edu/workshop/site
 # Contents and Structure  ------------------------------------------------
 nav:
 
+  - Introduction: index.md
   - Using the Bash shell:
     - Basic shell commands interactively: bash-basics.md
     - The Nano editor: nano.md

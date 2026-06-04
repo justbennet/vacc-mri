@@ -31,10 +31,22 @@ echo "Hello, world"
 
 ```
 
-Now that we have a Slurm job script, we submit it with the `sbatch` command.
+Slurm jobs will create output files.  Before we submit our first job, let's
+create a directory just for Slurm job output files.
 
 ```
-[grundoon@vacc-login Projects]$ sbatch ~/hello.sh
+mkdir ~/Projects/output
+```
+
+Slurm output files will go into the directory from which you run the `sbatch`
+command, so change to the `output` directory and run it.
+
+```
+cd output
+sbatch ~/hello.sh
+```
+Output:
+```
 Submitted batch job 4367584
 ```
 
@@ -44,9 +56,13 @@ for the JobID above will be `slurm-4367584.out`.  We can see what is in
 the output file using the `cat` command.
 
 ```
-[grundoon@vacc-login Projects]$ cat slurm-4367584.out 
+cat slurm-4367584.out
+```
+Output:
+```
 Hello, world
 ```
 
-In the next section, we'll create the job script that does skull stripping.
+In the next section, we'll create the job script that does skull stripping
+from a Slurm job.
 
